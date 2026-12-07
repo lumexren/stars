@@ -198,6 +198,7 @@
 
 ## Java 
 
+- [dotnetdreamer/open-android-dex](https://github.com/dotnetdreamer/open-android-dex) - Turn any android phone into Desktop class experience including full linux environment without root
 - [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed) - LSPosed Framework
 - [crimera/piko](https://github.com/crimera/piko) - morphe patches for twitter and instagram
 - [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) - Morphe Patches
