@@ -105,6 +105,7 @@
 
 ## C++ 
 
+- [askanen/kromite](https://github.com/askanen/kromite) - Kromite is based on Cromite fork of Bromite.
 - [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible
 - [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) - Tool for automatic PS5 executables porting to Linux and Windows
 - [microsoft/winget-cli](https://github.com/microsoft/winget-cli) - WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface).
@@ -360,6 +361,9 @@
 
 ## Rust 
 
+- [Ray-lea/Argus](https://github.com/Ray-lea/Argus) - 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+- [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) - A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.
+- [RustPython/RustPython](https://github.com/RustPython/RustPython) - A Python Interpreter written in Rust
 - [Koimsurai/Arke](https://github.com/Koimsurai/Arke) - A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.
 - [mtucciarone/EdenExplorer](https://github.com/mtucciarone/EdenExplorer) - 🚀 Blazing-fast, fully open-source Windows 11 file explorer built in Rust. A modern, lightweight, high-performance replacement for File Explorer.
 - [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) - 
@@ -367,10 +371,10 @@
 - [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) - misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux
 - [daijro/honeydew](https://github.com/daijro/honeydew) - An open-source, clean-room reimplementation of FL Studio Mobile, rebuilt in pure Rust.
 - [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein) - Tiny, Performant & 100% Native client for Discord made in Rust
-- [rokartur/vsrustium](https://github.com/rokartur/vsrustium) - Visual Studio Code, rebuilt in Rust
+- [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 - [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
-- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.
+- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plug
 - [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.3 rewritten in Rust.
 - [storytold/craft-launcher](https://github.com/storytold/craft-launcher) - The Craft App Launcher
 - [514-labs/dnsglobe](https://github.com/514-labs/dnsglobe) - Global DNS propagation checker TUI — watch a DNS record propagate across 34 public resolvers worldwide, on a world map in your terminal
@@ -424,6 +428,7 @@
 
 ## Shell 
 
+- [jqssun/android-titanium-browser](https://github.com/jqssun/android-titanium-browser) - Secure open-source Android browser with support for extensions
 - [lumexren/orangefox-flasher](https://github.com/lumexren/orangefox-flasher) - 
 - [lumexren/animecix-desktop-aur](https://github.com/lumexren/animecix-desktop-aur) - 
 - [lumexren/vscodium-code](https://github.com/lumexren/vscodium-code) - 
