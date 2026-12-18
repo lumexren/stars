@@ -324,7 +324,7 @@
 
 ## Python 
 
-- [lumexren/droidloom-keymapper](https://github.com/lumexren/droidloom-keymapper) - Keyboard-to-touch keymapper for Droidloom on Linux (Wayland/X11) with PyQt6 UI, visual profile editor, and on-screen overlay.
+- [lumexren/droidloom-keymapper](https://github.com/lumexren/droidloom-keymapper) - Keyboard-to-touch keymapper for Droidloom on Linux (Wayland/X11) with PyQt6 UI, visual profile editor, and on-screen overlay (AI-assisted)
 - [Muddyblack/tidesi](https://github.com/Muddyblack/tidesi) - tideSI (tidesi) – AI usage & quota widget – Yeah, I know yet another SI/AI usage widget, but I wanted one for my own NixOS setup that just worked the way I needed it to. If you're in the same boat, he
 - [lumexren/sysagent](https://github.com/lumexren/sysagent) - Autonomous, self-evolving Linux system daemon and AI assistant powered by a hybrid Cloud + Local Neural architecture
 - [antoniaci/blackbird](https://github.com/antoniaci/blackbird) - An OSINT tool to search for accounts by username and email in social networks.
@@ -494,7 +494,7 @@
 - [Yooooomi/your_spotify](https://github.com/Yooooomi/your_spotify) - Self hosted Spotify tracking dashboard
 - [ytmdesktop/ytmdesktop](https://github.com/ytmdesktop/ytmdesktop) - A Desktop App for YouTube Music
 - [refined-github/refined-github](https://github.com/refined-github/refined-github) - :octocat: Browser extension that simplifies the GitHub interface and adds useful features
-- [openchamber/openchamber](https://github.com/openchamber/openchamber) - Agentic Development Environment based on OpenCode AI agent
+- [openchamber/openchamber](https://github.com/openchamber/openchamber) - Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left off from any device.
 - [jackyzha0/quartz](https://github.com/jackyzha0/quartz) - 🌱 a fast, batteries-included static-site generator that transforms Markdown content into fully functional websites
 - [imputnet/helium-services](https://github.com/imputnet/helium-services) - services for helium browser provided on services.helium.imput.net
 - [Studio-Saelix/sencho](https://github.com/Studio-Saelix/sencho) - Self-hosted Docker Compose management platform. For single or multi-host compose-first workflow.
