@@ -184,12 +184,12 @@
 
 ## agents 
 
-- [openchamber/openchamber](https://github.com/openchamber/openchamber) - Agentic Development Environment based on OpenCode AI agent
+- [openchamber/openchamber](https://github.com/openchamber/openchamber) - Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left off from any device.
 - [Dokploy/dokploy](https://github.com/Dokploy/dokploy) - Open Source Alternative to Vercel, Netlify and Heroku.
 
 ## ai 
 
-- [openchamber/openchamber](https://github.com/openchamber/openchamber) - Agentic Development Environment based on OpenCode AI agent
+- [openchamber/openchamber](https://github.com/openchamber/openchamber) - Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left off from any device.
 - [zoicware/RemoveWindowsAI](https://github.com/zoicware/RemoveWindowsAI) - Force Remove Copilot, Recall and More in Windows 11
 - [upscayl/upscayl](https://github.com/upscayl/upscayl) - 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.
 - [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) - Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.
@@ -214,7 +214,7 @@
 
 ## android 
 
-- [lumexren/droidloom-keymapper](https://github.com/lumexren/droidloom-keymapper) - Keyboard-to-touch keymapper for Droidloom on Linux (Wayland/X11) with PyQt6 UI, visual profile editor, and on-screen overlay.
+- [lumexren/droidloom-keymapper](https://github.com/lumexren/droidloom-keymapper) - Keyboard-to-touch keymapper for Droidloom on Linux (Wayland/X11) with PyQt6 UI, visual profile editor, and on-screen overlay (AI-assisted)
 - [Xtr126/XtMapper](https://github.com/Xtr126/XtMapper) - Keyboard and mouse input mapper
 - [denialwm/droidloom](https://github.com/denialwm/droidloom) - Droidloom - weaving Android into Linux. Run Android Apps inside your Wayland session! Supports arm64 and x86_64 platforms, running arm64-only apps on x86_64 without closed source libraries.
 - [dotnetdreamer/open-android-dex](https://github.com/dotnetdreamer/open-android-dex) - Turn any android phone into Desktop class experience including full linux environment without root
@@ -618,7 +618,7 @@
 
 ## gaming 
 
-- [lumexren/droidloom-keymapper](https://github.com/lumexren/droidloom-keymapper) - Keyboard-to-touch keymapper for Droidloom on Linux (Wayland/X11) with PyQt6 UI, visual profile editor, and on-screen overlay.
+- [lumexren/droidloom-keymapper](https://github.com/lumexren/droidloom-keymapper) - Keyboard-to-touch keymapper for Droidloom on Linux (Wayland/X11) with PyQt6 UI, visual profile editor, and on-screen overlay (AI-assisted)
 - [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck) - Free, open-source Windows optimization tool for performance, privacy, and simplicity.
 
 ## generative-ai 
@@ -809,7 +809,7 @@
 
 ## linux 
 
-- [lumexren/droidloom-keymapper](https://github.com/lumexren/droidloom-keymapper) - Keyboard-to-touch keymapper for Droidloom on Linux (Wayland/X11) with PyQt6 UI, visual profile editor, and on-screen overlay.
+- [lumexren/droidloom-keymapper](https://github.com/lumexren/droidloom-keymapper) - Keyboard-to-touch keymapper for Droidloom on Linux (Wayland/X11) with PyQt6 UI, visual profile editor, and on-screen overlay (AI-assisted)
 - [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible
 - [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [ytmdesktop/ytmdesktop](https://github.com/ytmdesktop/ytmdesktop) - A Desktop App for YouTube Music
