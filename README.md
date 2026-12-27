@@ -361,6 +361,7 @@
 
 ## QML 
 
+- [bflycomputer/pond-interface](https://github.com/bflycomputer/pond-interface) - Interface for Pond
 - [lumexren/plasma-minimal-osd](https://github.com/lumexren/plasma-minimal-osd) - 
 - [lumexren/plasma-nm-networkd](https://github.com/lumexren/plasma-nm-networkd) - Lightweight drop-in replacement for KDE Plasma 6 plasma-nm powered by systemd-networkd and NetworkManager
 - [luisbocanegra/plasma-panel-colorizer](https://github.com/luisbocanegra/plasma-panel-colorizer) - Latte-Dock and WM status bar customization for the KDE Plasma panels
@@ -368,6 +369,7 @@
 
 ## Rust 
 
+- [fursonek/smooth](https://github.com/fursonek/smooth) - A bar, home panel, Start and window switcher for Windows 11, written in Rust
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping
 - [denialwm/droidloom](https://github.com/denialwm/droidloom) - Droidloom - weaving Android into Linux. Run Android Apps inside your Wayland session! Supports arm64 and x86_64 platforms, running arm64-only apps on x86_64 without closed source libraries.
 - [sohzm/winedroid](https://github.com/sohzm/winedroid) - run android apps on web, linux, macOS and windows
@@ -383,7 +385,7 @@
 - [daijro/honeydew](https://github.com/daijro/honeydew) - An open-source, clean-room reimplementation of FL Studio Mobile, rebuilt in pure Rust.
 - [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein) - Tiny, Performant & 100% Native client for Discord made in Rust
 - [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
-- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
+- [grapedjuice/aeri](https://github.com/grapedjuice/aeri) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
 - [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4 rewritten in Rust.
