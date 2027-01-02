@@ -395,7 +395,7 @@
 - [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust
 - [grapedjuice/aeri](https://github.com/grapedjuice/aeri) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
-- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.
+- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents.
 - [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4.1 rewritten in Rust.
 - [storytold/craft-launcher](https://github.com/storytold/craft-launcher) - The Craft App Launcher
 - [514-labs/dnsglobe](https://github.com/514-labs/dnsglobe) - Global DNS propagation checker TUI — watch a DNS record propagate across 34 public resolvers worldwide, on a world map in your terminal
